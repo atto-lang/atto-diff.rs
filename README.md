@@ -26,3 +26,7 @@ Run the tests with `cargo test --locked`.
 ## Current scope
 
 The tool compares supplied symbol facts. Computing semantic identities and body fingerprints from Atto source is future work.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
