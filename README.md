@@ -1,11 +1,28 @@
-# atto-diff.rs
+# Compare semantic symbol manifests
 
-Semantic comparisons of source revisions, including symbols, contracts, effects and behavioral evidence.
+Match symbols by stable ID and distinguish addition, deletion, rename, signature change and body fingerprint change.
 
-## First milestone
+## Input
 
-Show that a pure rename differs from a changed public contract.
+Rows use `old|new ID NAME SIGNATURE FINGERPRINT`. Signatures and fingerprints are opaque single tokens. IDs must be unique within each side.
 
-## Status
+## Run
 
-This repository currently documents the proposed scope.
+```sh
+cargo run --locked < examples/input.txt
+```
+
+Expected stdout:
+
+```text
+id1 renamed get -> read
+id2 signature i64 -> i32
+id2 implementation changed
+id3 added open
+```
+
+Run the tests with `cargo test --locked`.
+
+## Current scope
+
+The tool compares supplied symbol facts. Computing semantic identities and body fingerprints from Atto source is future work.
