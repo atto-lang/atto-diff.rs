@@ -1,0 +1,5 @@
+old id1 get i64 h1
+new id1 read i64 h1
+old id2 scale i64 h1
+new id2 scale i32 h2
+new id3 open bool h3
