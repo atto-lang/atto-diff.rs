@@ -92,7 +92,7 @@ mod tests {
     use super::*;
     #[test]
     fn example() {
-        assert_eq!(run(include_str!("../examples/input.txt"), &[]).unwrap(), "id1 renamed get -> read\nid2 signature i64 -> i32\nid2 implementation changed\nid3 added open\n");
+        assert_eq!(run(include_str!("../../examples/input.txt"), &[]).unwrap(), "id1 renamed get -> read\nid2 signature i64 -> i32\nid2 implementation changed\nid3 added open\n");
     }
     #[test]
     fn rejects_bad_input() {
